@@ -1,128 +1,234 @@
 {
-  "$schema": "https://schemas.wp.org/trunk/theme.json",
-  "version": 3,
-  "settings": {
-    "appearanceTools": true,
-    "useRootPaddingAwareAlignments": true,
-    "layout": {
-      "contentSize": "760px",
-      "wideSize": "1200px"
-    },
-    "color": {
-      "defaultPalette": false,
-      "defaultGradients": false,
-      "palette": [
-        { "slug": "base", "color": "#F3F1EC", "name": "Tło" },
-        { "slug": "contrast", "color": "#1C1F1E", "name": "Tekst" },
-        { "slug": "primary", "color": "#1F3D2E", "name": "Kolor marki" },
-        { "slug": "secondary", "color": "#C08A45", "name": "Mosiądz (tylko na ciemnym tle)" }
-      ]
-    },
-    "typography": {
-      "defaultFontSizes": false,
-      "fluid": true,
-      "fontFamilies": [
-        {
-          "slug": "oswald",
-          "name": "Oswald",
-          "fontFamily": "\"Oswald\", sans-serif",
-          "fontFace": [
-            {
-              "fontFamily": "Oswald",
-              "fontStyle": "normal",
-              "fontWeight": "700",
-              "src": [ "file:./assets/fonts/oswald/oswald-700.woff2" ]
-            }
-          ]
-        },
-        {
-          "slug": "inter",
-          "name": "Inter",
-          "fontFamily": "\"Inter\", sans-serif",
-          "fontFace": [
-            {
-              "fontFamily": "Inter",
-              "fontStyle": "normal",
-              "fontWeight": "400",
-              "src": [ "file:./assets/fonts/inter/inter-400.woff2" ]
-            },
-            {
-              "fontFamily": "Inter",
-              "fontStyle": "normal",
-              "fontWeight": "600",
-              "src": [ "file:./assets/fonts/inter/inter-600.woff2" ]
-            }
-          ]
-        }
-      ],
-      "fontSizes": [
-        { "slug": "small", "name": "Mały", "size": "0.9rem" },
-        { "slug": "medium", "name": "Średni", "size": "1.125rem" },
-        { "slug": "large", "name": "Duży", "size": "1.5rem", "fluid": { "min": "1.3rem", "max": "1.5rem" } },
-        { "slug": "x-large", "name": "Bardzo duży", "size": "2.25rem", "fluid": { "min": "1.75rem", "max": "2.25rem" } },
-        { "slug": "xx-large", "name": "Ogromny", "size": "3rem", "fluid": { "min": "2rem", "max": "3rem" } }
-      ]
-    },
-    "spacing": {
-      "units": [ "px", "rem", "%", "vh", "vw" ],
-      "spacingSizes": [
-        { "slug": "20", "name": "XS", "size": "0.5rem" },
-        { "slug": "30", "name": "S", "size": "1rem" },
-        { "slug": "40", "name": "M", "size": "clamp(1.25rem, 3vw, 2rem)" },
-        { "slug": "50", "name": "L", "size": "clamp(2rem, 5vw, 3.5rem)" },
-        { "slug": "60", "name": "XL", "size": "clamp(3rem, 8vw, 5rem)" }
-      ]
-    }
-  },
-  "styles": {
-    "color": {
-      "background": "var(--wp--preset--color--base)",
-      "text": "var(--wp--preset--color--contrast)"
-    },
-    "typography": {
-      "fontFamily": "var(--wp--preset--font-family--inter)",
-      "fontSize": "var(--wp--preset--font-size--medium)",
-      "lineHeight": "1.6"
-    },
-    "spacing": {
-      "padding": {
-        "left": "var(--wp--preset--spacing--40)",
-        "right": "var(--wp--preset--spacing--40)"
-      },
-      "blockGap": "1.25rem"
-    },
-    "elements": {
-      "heading": {
-        "typography": {
-          "fontFamily": "var(--wp--preset--font-family--oswald)",
-          "fontWeight": "700",
-          "textTransform": "uppercase",
-          "lineHeight": "1.15"
-        }
-      },
-      "h1": { "typography": { "fontSize": "var(--wp--preset--font-size--xx-large)" } },
-      "h2": { "typography": { "fontSize": "var(--wp--preset--font-size--x-large)" } },
-      "h3": { "typography": { "fontSize": "var(--wp--preset--font-size--large)" } },
-      "link": {
-        "color": { "text": "var(--wp--preset--color--primary)" },
-        "typography": { "textDecoration": "underline" }
-      },
-      "button": {
-        "color": {
-          "background": "var(--wp--preset--color--primary)",
-          "text": "var(--wp--preset--color--base)"
-        },
-        "typography": {
-          "fontFamily": "var(--wp--preset--font-family--inter)",
-          "fontWeight": "600"
-        },
-        "border": { "radius": "6px" }
-      }
-    },
-    "css": ":where(a, button, input, select, textarea, summary):focus-visible { outline: 3px solid var(--wp--preset--color--contrast); outline-offset: 3px; } header.wp-block-template-part :focus-visible, footer.wp-block-template-part :focus-visible, .wp-block-cover :focus-visible, .wp-block-button__link:focus-visible { outline-color: var(--wp--preset--color--base); } html { scroll-padding-top: 6rem; } .wp-block-navigation-item__content { min-height: 24px; min-width: 24px; padding-block: 0.5rem; } .wp-block-cover { background-color: var(--wp--preset--color--contrast); } footer.wp-block-template-part li::marker { color: var(--wp--preset--color--base); } @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } } @media (forced-colors: active) { .wp-block-button__link { border: 2px solid ButtonText; } }"
-  },
-  "templateParts": [
-    { "name": "header", "title": "Nagłówek", "area": "header" },
-    { "name": "footer", "title": "Stopka", "area": "footer" }
-  ]
+	"$schema": "https://schemas.wp.org/wp/7.2/theme.json",
+	"version": 3,
+	"settings": {
+		"appearanceTools": true,
+		"color": {
+			"defaultGradients": false,
+			"defaultPalette": false,
+			"palette": [
+				{
+					"color": "#F3F1EC",
+					"name": "Tło",
+					"slug": "base"
+				},
+				{
+					"color": "#1C1F1E",
+					"name": "Tekst",
+					"slug": "contrast"
+				},
+				{
+					"color": "#1F3D2E",
+					"name": "Kolor marki",
+					"slug": "primary"
+				},
+				{
+					"color": "#C08A45",
+					"name": "Mosiądz (tylko na ciemnym tle)",
+					"slug": "secondary"
+				}
+			]
+		},
+		"layout": {
+			"contentSize": "760px",
+			"wideSize": "1200px"
+		},
+		"spacing": {
+			"spacingSizes": [
+				{
+					"name": "XS",
+					"size": "0.5rem",
+					"slug": "20"
+				},
+				{
+					"name": "S",
+					"size": "1rem",
+					"slug": "30"
+				},
+				{
+					"name": "M",
+					"size": "clamp(1.25rem, 3vw, 2rem)",
+					"slug": "40"
+				},
+				{
+					"name": "L",
+					"size": "clamp(2rem, 5vw, 3.5rem)",
+					"slug": "50"
+				},
+				{
+					"name": "XL",
+					"size": "clamp(3rem, 8vw, 5rem)",
+					"slug": "60"
+				}
+			],
+			"units": [
+				"px",
+				"rem",
+				"%",
+				"vh",
+				"vw"
+			]
+		},
+		"typography": {
+			"defaultFontSizes": false,
+			"fluid": true,
+			"fontFamilies": [
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Oswald",
+							"fontStyle": "normal",
+							"fontWeight": "700",
+							"src": [
+								"file:./assets/fonts/oswald/oswald-700.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Oswald\", sans-serif",
+					"name": "Oswald",
+					"slug": "oswald"
+				},
+				{
+					"fontFace": [
+						{
+							"fontFamily": "Inter",
+							"fontStyle": "normal",
+							"fontWeight": "400",
+							"src": [
+								"file:./assets/fonts/inter/inter-400.woff2"
+							]
+						},
+						{
+							"fontFamily": "Inter",
+							"fontStyle": "normal",
+							"fontWeight": "600",
+							"src": [
+								"file:./assets/fonts/inter/inter-600.woff2"
+							]
+						}
+					],
+					"fontFamily": "\"Inter\", sans-serif",
+					"name": "Inter",
+					"slug": "inter"
+				}
+			],
+			"fontSizes": [
+				{
+					"name": "Mały",
+					"size": "0.9rem",
+					"slug": "small"
+				},
+				{
+					"name": "Średni",
+					"size": "1.125rem",
+					"slug": "medium"
+				},
+				{
+					"fluid": {
+						"max": "1.5rem",
+						"min": "1.3rem"
+					},
+					"name": "Duży",
+					"size": "1.5rem",
+					"slug": "large"
+				},
+				{
+					"fluid": {
+						"max": "2.25rem",
+						"min": "1.75rem"
+					},
+					"name": "Bardzo duży",
+					"size": "2.25rem",
+					"slug": "x-large"
+				},
+				{
+					"fluid": {
+						"max": "3rem",
+						"min": "2rem"
+					},
+					"name": "Ogromny",
+					"size": "3rem",
+					"slug": "xx-large"
+				}
+			]
+		},
+		"useRootPaddingAwareAlignments": true
+	},
+	"styles": {
+		"color": {
+			"background": "var(--wp--preset--color--base)",
+			"text": "var(--wp--preset--color--contrast)"
+		},
+		"css": ":where(a, button, input, select, textarea, summary):focus-visible { outline: 3px solid var(--wp--preset--color--contrast); outline-offset: 3px; } header.wp-block-template-part :focus-visible, footer.wp-block-template-part :focus-visible, .wp-block-cover :focus-visible, .wp-block-button__link:focus-visible { outline-color: var(--wp--preset--color--base); } html { scroll-padding-top: 6rem; } .wp-block-navigation-item__content { min-height: 24px; min-width: 24px; padding-block: 0.5rem; } .wp-block-cover { background-color: var(--wp--preset--color--contrast); } footer.wp-block-template-part li::marker { color: var(--wp--preset--color--base); } @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; } } @media (forced-colors: active) { .wp-block-button__link { border: 2px solid ButtonText; } }",
+		"elements": {
+			"button": {
+				"border": {
+					"radius": "6px"
+				},
+				"color": {
+					"background": "var(--wp--preset--color--primary)",
+					"text": "var(--wp--preset--color--base)"
+				},
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--inter)",
+					"fontWeight": "600"
+				}
+			},
+			"h1": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--xx-large)"
+				}
+			},
+			"h2": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--x-large)"
+				}
+			},
+			"h3": {
+				"typography": {
+					"fontSize": "var(--wp--preset--font-size--large)"
+				}
+			},
+			"heading": {
+				"typography": {
+					"fontFamily": "var(--wp--preset--font-family--oswald)",
+					"fontWeight": "700",
+					"lineHeight": "1.15",
+					"textTransform": "uppercase"
+				}
+			},
+			"link": {
+				"color": {
+					"text": "var(--wp--preset--color--primary)"
+				},
+				"typography": {
+					"textDecoration": "underline"
+				}
+			}
+		},
+		"spacing": {
+			"blockGap": "1.25rem",
+			"padding": {
+				"left": "var(--wp--preset--spacing--40)",
+				"right": "var(--wp--preset--spacing--40)"
+			}
+		},
+		"typography": {
+			"fontFamily": "var(--wp--preset--font-family--inter)",
+			"fontSize": "var(--wp--preset--font-size--medium)",
+			"lineHeight": "1.6"
+		}
+	},
+	"templateParts": [
+		{
+			"area": "header",
+			"name": "header",
+			"title": "Nagłówek"
+		},
+		{
+			"area": "footer",
+			"name": "footer",
+			"title": "Stopka"
+		}
+	]
 }
